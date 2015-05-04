@@ -14,5 +14,15 @@ A CSV (Comma Seperated Values) is extremley useful as it is a common format for 
 ```
 import csv
 def read_file(file_name):
-  with open(file_name, 'rb')
+  thelist = []
+  with open(file_name, 'rb') as csvfile:
+    thereader = csv.reader(csv.reader(csvfile, delimiter=',', quotechar='"')
+    for row in thereader:
+      thelist.append(row)
+```
+
+#####Writing a CSV:
+```
+import csv
+
 ```
